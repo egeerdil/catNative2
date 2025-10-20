@@ -56,6 +56,18 @@ class LanguageService: ObservableObject {
     
     func translate(_ key: String) -> String {
         let translations: [String: [Language: String]] = [
+            "cat_translator_onboarding_desc": [
+                .turkish: "Kedinizin miyavlarını yapay zeka ile anlama. 10 saniyelik kayıtla anında yorum ve öneri alın.",
+                .english: "Understand your cat's meows with AI. Record 10 seconds and get instant insights and tips.",
+                .spanish: "Entiende los maullidos de tu gato con IA. Graba 10 segundos y obtén ideas y consejos al instante.",
+                .chinese: "用AI理解你的猫咪喵叫。录制10秒即可获得即时见解与建议。"
+            ],
+            "cat_mood_camera_onboarding_desc": [
+                .turkish: "Poz ve yüz ifadelerinden ruh halini analiz edin. Fotoğraf çekin, rahatlık düzeyi ve öneriler alın.",
+                .english: "Analyze mood from pose and facial cues. Take a photo to get comfort level and guidance.",
+                .spanish: "Analiza el estado de ánimo por la postura y las expresiones. Toma una foto para ver su confort y recomendaciones.",
+                .chinese: "通过姿势与表情分析情绪。拍照即可获取舒适度与建议。"
+            ],
             "health_tracker": [
                 .turkish: "Sağlık Takipçisi",
                 .english: "Health Tracker",

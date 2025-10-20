@@ -11,7 +11,7 @@ struct ProfileScreen: View {
     @EnvironmentObject var languageService: LanguageService
     @EnvironmentObject var usageService: UsageService
     @EnvironmentObject var subscriptionService: SubscriptionService
-    @StateObject private var catService = CatService.shared
+    @ObservedObject private var catService = CatService.shared
     @State private var user: User?
     @State private var isLoading = false
     @State private var showAddCatModal = false

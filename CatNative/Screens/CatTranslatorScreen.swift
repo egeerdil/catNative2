@@ -72,7 +72,7 @@ struct CatTranslatorScreen: View {
                 .fontWeight(.bold)
                 .foregroundColor(.primary)
             
-            Text(languageService.translate("screen_description"))
+            Text(languageService.translate("cat_translator_onboarding_desc"))
                 .font(.body)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.center)

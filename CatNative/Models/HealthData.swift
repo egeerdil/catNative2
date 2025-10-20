@@ -11,6 +11,7 @@ struct HealthData: Identifiable, Codable {
     let id: UUID
     let catId: UUID
     let userId: UUID
+    let catDatabaseId: Int? // Store the cat's database ID for inserts
     let food: Double
     let toilet: Int
     let weight: Double
@@ -32,6 +33,7 @@ struct HealthData: Identifiable, Codable {
         id: UUID = UUID(),
         catId: UUID,
         userId: UUID,
+        catDatabaseId: Int? = nil,
         food: Double,
         toilet: Int,
         weight: Double,
@@ -51,6 +53,7 @@ struct HealthData: Identifiable, Codable {
         self.id = id
         self.catId = catId
         self.userId = userId
+        self.catDatabaseId = catDatabaseId
         self.food = food
         self.toilet = toilet
         self.weight = weight

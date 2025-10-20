@@ -75,7 +75,7 @@ struct CatMoodCameraScreen: View {
                 .fontWeight(.bold)
                 .foregroundColor(.primary)
             
-            Text(languageService.translate("screen_description"))
+            Text(languageService.translate("cat_mood_camera_onboarding_desc"))
                 .font(.body)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.center)

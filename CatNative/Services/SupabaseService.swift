@@ -529,10 +529,7 @@ class SupabaseService: ObservableObject {
             throw SupabaseError.notAuthenticated
         }
         
-        guard let catDatabaseId = reminder.catDatabaseId else {
-            print("❌ Cat database ID not found for reminder")
-            throw SupabaseError.unknown
-        }
+        let catDatabaseId = reminder.catDatabaseId
         
         // Check if reminder already exists for this cat
         let existingReminders: [CatReminderExistsResponse] = try await client
